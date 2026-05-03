@@ -1,0 +1,18 @@
+body {
+  margin: 0;
+}
+
+@media (min-width: 768px) {
+  body::before {
+    content: "Open in mobile view 📱";
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 20px;
+  }
+
+  #root {
+    display: none;
+  }
+}
